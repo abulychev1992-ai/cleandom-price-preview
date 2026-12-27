@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Цены на уборку квартир, домов и офисов в Москве | CleanDom</title>
+<meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="no-referrer">
+<meta name="description" content="Цены CleanDom на уборку квартир в Москве по площади и количеству комнат. Рассчитайте стоимость уборки, сравните виды работ и посмотрите прайс на мойку окон.">
+<link rel="preload" href="Nunito-ExtraBold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="page.css"><script defer src="page.js"></script>
+</head><body>
+<svg style="display:none" xmlns="http://www.w3.org/2000/svg"><defs>
+<symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.7"/></symbol>
+<symbol id="ap" viewBox="0 0 24 24"><path d="M2 11 12 3l10 8M5 9v12h14V9M10 21v-7h4v7"/></symbol>
+<symbol id="win" viewBox="0 0 24 24"><path d="M4 20V4h16v16M2 20h20M12 4v16M7 11l2-2m6 5 2-2"/></symbol>
+<symbol id="more" viewBox="0 0 24 24"><path d="M7 3h7v3H7zm0 2H4m8 1 2 4 3 2 1 8H5l1-8 3-2V6m5 7H6m12-8h4m-2-2v4M3 9h1"/></symbol>
+<symbol id="office" viewBox="0 0 24 24"><path d="M2 21h20M4 21V3h10v18m0-13h6v13M8 7h2M8 11h2M8 15h2m7-3h.5M17 16h.5"/></symbol>
+<symbol id="sofa" viewBox="0 0 24 24"><path d="M5 11V7q0-3 3-3h8q3 0 3 3v4M6 14h12v-2a2 2 0 0 1 4 0v5q0 2-2 2H4q-2 0-2-2v-5a2 2 0 0 1 4 0zm-1 5v2m14-2v2M12 4v10"/></symbol>
+<symbol id="cal" viewBox="0 0 24 24"><rect x="4" y="2" width="16" height="20" rx="3"/><path d="M8 6h8v3H8zM8 13h.2M12 13h.2M16 13h.2M8 17h.2m3.8 0h.2m3.8 0h.2"/></symbol>
+<symbol id="check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+</defs></svg>
+<header><div class="wrap top"><a href="#start" aria-label="CleanDom"><img class="logo" src="logo.svg" alt="CleanDom"></a>
+<div class="place"><svg><use href="#pin"/></svg>Москва и область</div>
+<nav><a href="#price">Цены</a><a href="#work">Что входит</a><a href="#faq">Вопросы</a></nav>
+<div class="contacts"><b>8 (499) 504-04-52</b><small>Ежедневно с 9:00 до 19:00</small></div>
+<button class="border launch">Заказать уборку</button>
+<button id="menu" aria-label="Меню" aria-expanded="false"><svg viewBox="0 0 24 24"><path d="M2 5h20M2 12h20M2 19h20"/></svg></button></div></header>
+<main id="start">
+<section class="hero"><div class="wrap heroInner">
+<div class="copy"><h1>Цены на уборку<br><span>квартир в Москве</span></h1>
+<p>Выберите вид уборки и параметры квартиры, чтобы узнать предварительную стоимость.</p>
+<div class="selector" id="types" role="group" aria-label="Вид уборки">
+<button aria-pressed="true">Поддерживающая</button><button aria-pressed="false">Генеральная</button><button aria-pressed="false">После ремонта</button></div>
+<div class="params"><label for="param" id="caption">Количество комнат</label><div class="picker"><button aria-label="Уменьшить" id="minus">−</button><select id="param"></select><button aria-label="Увеличить" id="plus">+</button></div></div>
+<div class="quote"><div aria-live="polite"><small>Стоимость уборки</small><strong id="sum">от 5 000 ₽</strong></div><button class="primary launch">Заказать уборку</button></div>
+<small id="hint">Минимальная сумма заказа — 5 000 ₽.</small></div>
+<div class="scene"><img src="slide-img.png" alt="Клинеры за работой в гостиной" width="594" height="419" fetchpriority="high"><i class="star s1"></i><i class="star s2"></i><i class="star s3"></i></div>
+</div></section>
+<section class="wrap block" id="price"><h2>Прайс-лист на клининг</h2>
+<div class="tabs" role="group" aria-label="Раздел прайса">
+<button aria-pressed="true"><svg><use href="#ap"/></svg>Квартиры</button><button aria-pressed="false"><svg><use href="#win"/></svg>Мойка окон</button><button aria-pressed="false"><svg><use href="#more"/></svg>Допуслуги</button><button aria-pressed="false"><svg><use href="#sofa"/></svg>Химчистка</button><button aria-pressed="false"><svg><use href="#office"/></svg>Дома и офисы</button></div>
+<div id="prices"></div>
+</section>
+<section id="work"><div class="wrap block"><h2>Что входит в стоимость уборки</h2><div class="kinds">
+<article><div class="ico"><svg><use href="#ap"/></svg></div><h3>Поддерживающая</h3><p>Для регулярного ухода за квартирой.</p><ul><li>Собираем пыль с доступных поверхностей</li><li>Пылесосим и моем полы</li><li>Протираем кухонную столешницу и чистим сантехнику</li></ul><button class="border choose" data-k="0">Рассчитать стоимость</button></article>
+<article><div class="ico"><svg><use href="#more"/></svg></div><h3>Генеральная</h3><p>Для тщательной уборки всех комнат.</p><ul><li>Моем двери и плинтусы</li><li>Очищаем плитку в ванной на всю высоту</li><li>Удаляем водный камень с сантехники</li></ul><button class="border choose" data-k="1">Рассчитать стоимость</button></article>
+<article><div class="ico"><svg><use href="#win"/></svg></div><h3>После ремонта</h3><p>Перед расстановкой мебели и переездом.</p><ul><li>Собираем строительную пыль</li><li>Очищаем поверхности от следов отделки</li><li>Собираем и выносим мелкий строительный мусор</li></ul><button class="border choose" data-k="2">Рассчитать стоимость</button></article>
+</div></div></section>
+<section class="wrap block questions" id="faq"><div><h2>Частые вопросы</h2><img src="company.png" alt="" loading="lazy" width="290" height="258"></div><div>
+<details open><summary>Как узнать цену уборки моей квартиры?</summary><p>Для поддерживающей уборки выберите число комнат. Для генеральной и послеремонтной укажите площадь. Если вашей площади нет в списке, менеджер рассчитает стоимость индивидуально.</p></details>
+<details><summary>Почему у небольшой квартиры есть минимальная цена?</summary><p>Для разовой уборки квартиры действует минимальная сумма заказа 5 000 ₽. Если выбранные работы стоят меньше, в расчёте отобразится этот минимум.</p></details>
+<details><summary>Как рассчитывается стоимость мойки окон?</summary><p>Учитываем число и размер створок, тип остекления и степень загрязнения. Например, мойка двух стандартных двухстворчатых окон по прайсу стоит 950 ₽. Условия отдельного выезда уточняются при заказе.</p></details>
+<details><summary>Что можно добавить к уборке?</summary><p>К поддерживающей уборке можно добавить мытьё духовки, холодильника или микроволновки изнутри. Удобнее указать эти работы при заказе, чтобы клинер заранее выделил время.</p></details>
+<details><summary>Нужно ли готовить инвентарь?</summary><p>Для поддерживающей уборки понадобятся ваши пылесос и стремянка. Если их нет, предупредите менеджера при согласовании заказа.</p></details>
+<details><summary>Крупный мусор после ремонта вывезут?</summary><p>Вынос крупного строительного мусора согласуется отдельно. Сообщите, что именно осталось после работ и в каком объёме.</p></details>
+</div></section>
+</main><footer><div class="wrap"><img src="logo-footer.svg" alt="CleanDom"><div>Москва и Московская область<br><small>Ежедневно с 9:00 до 19:00</small></div><div>8 (499) 504-04-52<br><small>info@cleandom.su</small></div><button class="primary launch">Заказать уборку</button></div><div class="wrap note">Макет для согласования. Заявки не отправляются. Цены указаны для предварительного расчёта.</div></footer>
+<dialog id="modal" aria-labelledby="modalHeading"><button id="x" aria-label="Закрыть">×</button><small>CleanDom · Предпросмотр</small><h2 id="modalHeading">Ваш заказ</h2><p id="summary"></p><strong id="total"></strong><p>В этом макете заявки не отправляются. Стоимость и состав работ менеджер уточнит перед заказом.</p><button class="primary" id="back">Вернуться к прайсу</button></dialog>
+</body></html>
